@@ -1,0 +1,15 @@
+{
+  "base_amount": 500.0,
+  "percentage_fee": 2.5,
+  "fixed_fee": 2.5,
+  "additional_charges": 0.0,
+  "discount_applied": 0.0,
+  "total_fees": 5.0,
+  "net_amount": 495.0,
+  "amount_payable": 500.0,
+  "calculation_details": [
+    "Transaction type: Domestic bank transfer",
+    "Total fees calculated: $5.00"
+  ],
+  "calculation_timestamp": "2026-01-30T14:33:58.211020"
+}
